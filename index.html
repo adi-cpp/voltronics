@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Voltix — discover thoughtfully selected tech, audio, gaming and smart home essentials.">
+  <title>Voltix | Tech, made exciting.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Free shipping on orders over ₹2,999 <span>✦</span> Easy 7-day returns</div>
+  <header class="header">
+    <a class="logo" href="#" aria-label="Voltix home"><span class="logo-mark">V</span> voltix<span class="logo-dot">.</span></a>
+    <nav class="nav" id="mainNav">
+      <a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#deals">Deals</a><a href="#about">Why Voltix</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" aria-label="Search" id="searchToggle">⌕</button>
+      <button class="icon-btn" aria-label="Wishlist" id="wishlistButton">♡ <span class="action-label">Wishlist</span></button>
+      <button class="cart-button" id="cartButton" aria-label="Open shopping cart">Bag <span class="cart-count" id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+  <div class="search-bar" id="searchBar"><input id="searchInput" type="search" placeholder="Search headphones, cameras, smart watches..." aria-label="Search products"><button id="clearSearch">✕</button></div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE NEXT-GEN TECH EDIT</div>
+        <h1>Make room<br>for <em>better</em><br>technology<span class="hero-period">.</span></h1>
+        <p>Thoughtful tech. Standout design. Everyday upgrades that just make sense.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#shop">Explore collection <span>↗</span></a><a class="text-link" href="#categories">Discover categories</a></div>
+        <div class="hero-proof"><div class="avatar-stack"><span>J</span><span>A</span><span>M</span><span>+</span></div><div><strong>4.9/5</strong><small>Loved by 12k+ tech people</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <img class="hero-product" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30b?auto=format&fit=crop&w=1000&q=90" alt="Premium wireless headphones">
+        <div class="floating-tag tag-top"><span class="tag-icon">✦</span><span><b>Sound, reimagined</b><small>Immersive by design</small></span></div>
+        <div class="floating-tag tag-bottom"><span class="tag-price">₹8,499</span><span><b>Studio Pro X</b><small>Featured pick</small></span></div>
+        <div class="hero-index">01 <span>/</span> 04</div>
+      </div>
+    </section>
+
+    <section class="category-section section-wrap" id="categories">
+      <div class="section-heading"><div><span class="eyebrow">BROWSE YOUR WORLD</span><h2>Find your <em>frequency.</em></h2></div><p>Good tech should fit your life.<br>Start with what moves you.</p></div>
+      <div class="category-grid">
+        <button class="category-card cat-a" data-category="Audio"><span class="cat-number">01 / AUDIO</span><span class="cat-title">Hear more.</span><img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=700&q=85" alt="Wireless headphones"><span class="cat-arrow">↗</span></button>
+        <button class="category-card cat-b" data-category="Wearables"><span class="cat-number">02 / WEARABLES</span><span class="cat-title">Move smarter.</span><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85" alt="Minimal smartwatch"><span class="cat-arrow">↗</span></button>
+        <button class="category-card cat-c" data-category="Gaming"><span class="cat-number">03 / GAMING</span><span class="cat-title">Play different.</span><img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=85" alt="Gaming controller"><span class="cat-arrow">↗</span></button>
+        <button class="category-card cat-d" data-category="Smart Home"><span class="cat-number">04 / SMART HOME</span><span class="cat-title">Live connected.</span><img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=700&q=85" alt="Smart home device"><span class="cat-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading shop-heading"><div><span class="eyebrow">THE GOOD STUFF</span><h2>Current <em>favourites.</em></h2></div><div class="shop-controls"><div class="filter-pills" id="filterPills"><button class="active" data-filter="All">All</button><button data-filter="Audio">Audio</button><button data-filter="Wearables">Wearables</button><button data-filter="Gaming">Gaming</button><button data-filter="Smart Home">Smart home</button></div><select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option></select></div></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No products match your search. Try another keyword.</p>
+    </section>
+
+    <section class="promo-section section-wrap" id="deals">
+      <div class="promo-card"><div class="promo-copy"><span class="eyebrow">A LITTLE EXTRA MAGIC</span><h2>Upgrade your<br>everyday.</h2><p>Take 15% off your first order. Your next favourite thing is waiting.</p><a href="#shop" class="light-btn">Shop the edit <span>↗</span></a><small>Use code <b>HELLOVOLTIX</b> at checkout</small></div><div class="promo-visual"><div class="promo-circle"></div><img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=90" alt="Wireless earbuds"></div><span class="promo-stamp">15%<small>OFF</small></span></div>
+    </section>
+
+    <section class="benefits section-wrap" id="about"><div class="benefit"><span>✦</span><div><b>Curated, not crowded</b><small>Only tech worth your attention.</small></div></div><div class="benefit"><span>↗</span><div><b>Fast, free shipping</b><small>On orders over ₹2,999.</small></div></div><div class="benefit"><span>♡</span><div><b>Here when you need us</b><small>Real people, real support.</small></div></div><div class="benefit"><span>↺</span><div><b>Easy 7-day returns</b><small>Shop with peace of mind.</small></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="footer-main"><div><a class="logo footer-logo" href="#"><span class="logo-mark">V</span> voltix<span class="logo-dot">.</span></a><p>Technology for the way<br>you live, work and play.</p></div><div class="footer-links"><div><b>Explore</b><a href="#shop">All products</a><a href="#categories">Categories</a><a href="#deals">Offers</a></div><div><b>Help</b><a href="#about">Shipping & returns</a><a href="mailto:hello@voltix.example">Contact us</a><a href="#about">FAQs</a></div><div><b>Stay in the loop</b><p>New drops, good finds. No noise.</p><form id="newsletterForm"><input type="email" placeholder="Your email address" required><button aria-label="Subscribe">↗</button></form><small id="newsletterMessage"></small></div></div></div><div class="footer-bottom"><span>© 2026 Voltix. Demo storefront for portfolio use.</span><span>Made for curious minds. <b>✦</b></span></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true"><div class="drawer-head"><div><span class="eyebrow">YOUR SELECTION</span><h3>Your bag <span id="drawerCount">(0)</span></h3></div><button class="close-btn" id="closeCart" aria-label="Close cart">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="checkout-btn" id="checkoutButton">Continue to checkout <span>↗</span></button><small class="demo-note">Demo checkout — no payment will be collected.</small></div></aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
